@@ -48,7 +48,7 @@ Create/edit `.env` file:
 
 ```env
 # Supabase Configuration
-VITE_SUPABASE_URL=https://rjqkvproiplpvpoodshu.supabase.co
+VITE_SUPABASE_URL=your_supabase_project_url
 VITE_SUPABASE_ANON_KEY=your_anon_key
 
 # Custom SMTP Configuration
@@ -229,8 +229,10 @@ For issues or questions, check the documentation files or contact the developmen
 
 ---
 
-**Admin Credentials (Default)**
-- Email: admin@intervisionai.com
-- Password: Admin@123
+---
 
-**Note**: Change admin password after first login in production!
+## Demo Access
+
+Admin credentials should be configured during setup.
+
+Do not store production credentials in public repositories.
