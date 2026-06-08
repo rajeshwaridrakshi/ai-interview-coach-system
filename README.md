@@ -103,9 +103,8 @@ npm run server
 
 ### Admin Login
 1. Visit `/login`
-2. Email: `admin@intervisionai.com`
-3. Password: `Admin@123`
-4. → Redirects to `/admin`
+2. Use configured admin credentials
+3. → Redirects to `/admin`
 
 ### Candidate Registration
 1. Visit `/signup`
